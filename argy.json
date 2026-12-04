@@ -1,12 +1,12 @@
 {
-  "version": "3.0.1",
+  "version": "3.1.0",
   "description": "The AI coding agent built for the terminal",
   "homepage": "https://github.com/demkada/argy-code",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/demkada/argy-code/releases/download/v3.0.1/argy-windows-x64.zip",
-      "hash": "30b93d17da1c1ddaf19678a0d32cc2f57285a6256348c80cf192e7a87d3a7163"
+      "url": "https://github.com/demkada/argy-code/releases/download/v3.1.0/argy-windows-x64.zip",
+      "hash": "45c52eb1083a0ece4ad513e92f16fdb52fdadff0a039bd6cf0528440e8144ac5"
     }
   },
   "bin": "argy.exe",
